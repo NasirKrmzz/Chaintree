@@ -1,0 +1,244 @@
+/* src/ProfileEditor.css (GÜNCELLENDİ) */
+
+/* Tema ve renk iyileştirmeleri */
+.editor-container {
+  background: none;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Bu sefer ana kapsayıcıda beyaz arkaplan YOK */
+.editor-container {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  background: none;
+  font-family: inherit;
+}
+
+/* "Links" başlığı */
+.links-header {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #222;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+/* SS'TEKİ EN BÜYÜK FARK: 
+  Profil alanı artık beyaz bir kutuda DEĞİL, 
+  direkt sayfanın gri arkaplanı üzerinde.
+*/
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 8px;
+}
+
+/* BU YENİ KOD: */
+.avatar-placeholder {
+  /* width ve height'i kaldırıp font-size ile boyut veriyoruz */
+  font-size: 90px; /* İkonu büyüt */
+  color: #e0e0e0; /* Placeholder rengi */
+  background: none; /* Arkaplanı kaldır */
+  margin-bottom: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Bu YENİ bloğu da ekle (avatarın hemen altına) */
+.avatar-placeholder svg {
+  display: block; /* Düzgün hizalama için */
+}
+
+/* Input ve Textarea'yı SS'tekine benzetiyoruz:
+  Neredeyse görünmez, sadece tıklayınca belirgin.
+*/
+.title-input {
+  border: none;
+  background: none;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 2px 0;
+  width: 80%;
+  margin-bottom: 2px;
+  outline: none;
+  border-radius: 6px;
+}
+.title-input:hover, .title-input:focus {
+  background: #f3eaff;
+  box-shadow: 0 0 0 1px #7a31d3;
+}
+
+.bio-textarea {
+  border: none;
+  background: none;
+  font-size: 1rem;
+  text-align: center;
+  width: 80%;
+  min-height: 30px;
+  resize: none;
+  font-family: inherit;
+  color: #888;
+  outline: none;
+  border-radius: 6px;
+  padding: 2px 0;
+}
+.bio-textarea:hover, .bio-textarea:focus {
+  background: #f3eaff;
+  box-shadow: 0 0 0 1px #7a31d3;
+}
+
+/* "+ Add" Butonu */
+.add-link-btn {
+  background: #7a31d3;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 22px 0;
+  width: 100%;
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 32px;
+  transition: transform 0.2s, background 0.2s;
+  box-shadow: 0 2px 8px rgba(122,49,211,0.08);
+}
+.add-link-btn:hover {
+  background: #5d25a0;
+  transform: scale(1.01);
+}
+
+/* Link Listesi */
+.link-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Link Kartı - SS'tekine daha çok benziyor */
+.link-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 16px;
+  border: 1px solid #ececec;
+}
+
+/* Kartın içindeki ana yapı: Handle | İçerik | Toggle */
+.link-card-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* BU YENİ KOD: */
+.drag-handle {
+  color: #aaa;
+  cursor: grab;
+  font-size: 1.5rem;
+  padding-right: 5px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.link-inputs {
+  flex-grow: 1; /* Kalan tüm alanı kapla */
+}
+
+.link-inputs input {
+  width: 100%;
+  background: #f3eaff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 1rem;
+  outline: none;
+  color: #222;
+  transition: box-shadow 0.2s;
+}
+.link-inputs input:focus {
+  box-shadow: 0 0 0 2px #7a31d3;
+}
+.link-inputs input[placeholder="Title"] {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Ayak kısmı (Sil butonu) */
+.link-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 15px;
+  margin-top: 15px;
+  border-top: 1px solid #f0f0f0;
+}
+
+/* BU YENİ KOD: */
+.trash-btn {
+  color: #a0a0a0; /* Rengi SS'tekine daha yakın (gri) */
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem; /* İkon boyutu */
+  transition: color 0.2s; /* Geçiş efekti */
+}
+/* Bu YENİ bloğu da ekle (trash-btn'in hemen altına) */
+.trash-btn:hover {
+  color: #e63946; /* Sadece hover olunca kırmızı yap */
+}
+/* Toggle Anahtarı (Aynı kaldı, stili iyiydi) */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 28px;
+  flex-shrink: 0;
+}
+.toggle-switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #ccc;
+  transition: 0.4s;
+  border-radius: 28px;
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px; width: 20px;
+  left: 4px; bottom: 4px;
+  background: #fff;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+input:checked + .slider { background: #4cd964; }
+input:checked + .slider:before { transform: translateX(22px); }
+
+/* Animasyonlar */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.link-card {
+  animation: slideIn 0.3s ease-out forwards;
+}
+
+/* Her kart için gecikme ekle */
+.link-card:nth-child(1) { animation-delay: 0.1s; }
+.link-card:nth-child(2) { animation-delay: 0.2s; }
+.link-card:nth-child(3) { animation-delay: 0.3s; }
+.link-card:nth-child(4) { animation-delay: 0.4s; }
+.link-card:nth-child(5) { animation-delay: 0.5s; }
