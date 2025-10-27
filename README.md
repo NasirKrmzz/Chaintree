@@ -1,5 +1,30 @@
 # ChainTree - On-Chain LinkTree
 
+<div align="center">
+
+## 🌐 **LIVE SITE**
+
+### 🚀 **[Visit ChainTree](https://4nivmskd65g5tno52a8imu4r54bvstzvokqmwpu5zpr99z41ok.trwal.app/)**
+
+**🔗 SuiNS Domain:** `chaintree.sui`
+
+[![Live Site](https://img.shields.io/badge/🌐_Visit_ChainTree-blue?style=for-the-badge&logo=globe)](https://4nivmskd65g5tno52a8imu4r54bvstzvokqmwpu5zpr99z41ok.trwal.app/)
+
+[![SuiNS Domain](https://img.shields.io/badge/🔗_chaintree.sui-green?style=for-the-badge&logo=link)](https://chaintree.sui)
+
+<details>
+<summary>📋 Technical Details</summary>
+
+**Site Object ID:** `0xbb6450118cccbb7c1f6725c9cbd65356d035363960dc34f6e82a7c4649ef5b33`
+
+**Walrus URL:** `https://4nivmskd65g5tno52a8imu4r54bvstzvokqmwpu5zpr99z41ok.trwal.app/`
+
+</details>
+
+</div>
+
+---
+
 A decentralized LinkTree built on Sui blockchain with Walrus Sites deployment and SuiNS integration.
 
 ## 🚀 Features
@@ -60,7 +85,7 @@ dist/                   # Built frontend
 ## 🚀 Deployment
 
 ### Walrus Sites
-- **Site Object ID**: `0xbab4d69f2e3b85870d89ca818183c2610db1b5ced8ad2758271a82438030f884`
+- **Site Object ID**: `0xbb6450118cccbb7c1f6725c9cbd65356d035363960dc34f6e82a7c4649ef5b33`
 - **URL**: `https://4nivmskd65g5tno52a8imu4r54bvstzvokqmwpu5zpr99z41ok.trwal.app/`
 
 ### SuiNS Domain
