@@ -4,11 +4,11 @@
 
 ## 🌐 **LIVE SITE**
 
-### 🚀 **[Visit ChainTree](https://4nivmskd65g5tno52a8imu4r54bvstzvokqmwpu5zpr99z41ok.trwal.app/)**
+### 🚀 **[Visit ChainTree](https://4o50pe7m5rkps1hwwdkiyekuzyb7zacr3o20f7rm7x3c0iu90z.trwal.app/)**
 
 **🔗 SuiNS Domain:** `chaintree.sui`
 
-[![Live Site](https://img.shields.io/badge/🌐_Visit_ChainTree-blue?style=for-the-badge&logo=globe)](https://4nivmskd65g5tno52a8imu4r54bvstzvokqmwpu5zpr99z41ok.trwal.app/)
+[![Live Site](https://img.shields.io/badge/🌐_Visit_ChainTree-blue?style=for-the-badge&logo=globe)](https://4o50pe7m5rkps1hwwdkiyekuzyb7zacr3o20f7rm7x3c0iu90z.trwal.app/)
 
 [![SuiNS Domain](https://img.shields.io/badge/🔗_chaintree.sui-green?style=for-the-badge&logo=link)](https://chaintree.sui)
 
